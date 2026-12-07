@@ -10,7 +10,8 @@
       "since": null,
       "reviews": 2894,
       "claims": 8710,
-      "topics": 3753
+      "topics": 3753,
+      "snapshot_date": "2026-10-31"
     },
     {
       "key": "09c50ddb1fa310d5b1e2dcb6",
@@ -22,7 +23,8 @@
       "since": "2023-01-17",
       "reviews": 3677,
       "claims": 10341,
-      "topics": 3830
+      "topics": 3830,
+      "snapshot_date": "2026-11-17"
     },
     {
       "key": "5ba1ac8332bb042401ff67c0",
@@ -34,7 +36,8 @@
       "since": "2026-08-01",
       "reviews": 15103,
       "claims": 22829,
-      "topics": 6127
+      "topics": 6127,
+      "snapshot_date": "2026-11-07"
     }
   ]
 }

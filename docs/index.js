@@ -31,6 +31,7 @@ function navigation() {
       b.setAttribute('aria-label',m.game+' · '+model(m.analysis)+' '+m.effort);
       b.setAttribute('aria-current',String(m.key===selected?.key));
       b.append(node('small',number(m.reviews)+' отзывов'+(m.since?' · с '+m.since:'')));
+      if(m.snapshot_date)b.append(node('small','Срез · '+m.snapshot_date+' (UTC)'));
       b.onclick=()=>select(m,view,true);group.append(b);
     }
     nav.append(group);
@@ -46,6 +47,7 @@ function select(m,nextView,remember=false) {
   navigation();$('game-detail').hidden=false;$('notice').hidden=true;
   $('name').textContent=m.game;document.title=m.game+' · Steam Review Maps';
   $('models').textContent='Анализ — '+model(m.analysis)+' · '+m.effort+'　 Перевод — '+model(m.translation)+'　 AppID '+m.app_id;
+  $('snapshot-date').textContent=m.snapshot_date?'Дата среза · '+m.snapshot_date+' (UTC)':'Дата среза не зафиксирована';
   $('review-count').textContent=number(m.reviews);$('claim-count').textContent=number(m.claims);$('topic-count').textContent=number(m.topics);
   $('period').textContent=m.since?'С '+m.since+' включительно (UTC)':'Все отзывы в опубликованном срезе';
   const base='maps/'+m.key+'/';
