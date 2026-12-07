@@ -10,6 +10,8 @@
   }
   game.addEventListener('change', navigate);
   language.addEventListener('change', navigate);
+  game.disabled = false;
+  language.disabled = false;
   fetch('../../catalog.json', {cache:'no-store'}).then(r => {
     if (!r.ok) throw Error();
     return r.json();
