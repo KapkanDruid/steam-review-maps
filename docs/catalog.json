@@ -13,6 +13,18 @@
       "topics": 3753
     },
     {
+      "key": "09c50ddb1fa310d5b1e2dcb6",
+      "game": "Die in the Dungeon",
+      "app_id": 2026820,
+      "analysis": "gpt-6.1-terra",
+      "translation": "gpt-6-luna",
+      "effort": "xhigh",
+      "since": "2023-01-17",
+      "reviews": 3677,
+      "claims": 10341,
+      "topics": 3830
+    },
+    {
       "key": "5ba1ac8332bb042401ff67c0",
       "game": "Slay the Spire 2",
       "app_id": 2868840,
