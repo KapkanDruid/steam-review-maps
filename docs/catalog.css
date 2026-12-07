@@ -1,0 +1,27 @@
+:root{color-scheme:dark;font-family:"Segoe UI",system-ui,sans-serif;background:#10151e;color:#edf2f9;--muted:#a6b7ce;--line:#303f53;--panel:#192331;--blue:#b5d4ff}
+*{box-sizing:border-box}body{margin:0}button,input{font:inherit;color:inherit}
+.top{display:flex;align-items:baseline;gap:18px;padding:18px clamp(16px,3vw,42px);border-bottom:1px solid var(--line);background:#131b26}
+.brand{font-size:19px;font-weight:700;letter-spacing:-.025em}.top span,.metadata,.stats span,#matches,#page,label{color:var(--muted);font-size:13px}
+.layout{display:grid;grid-template-columns:minmax(235px,300px) minmax(0,1fr);min-height:calc(100vh - 62px)}
+aside{background:#141c28;padding:22px 15px;border-right:1px solid var(--line)}label{display:block;margin-bottom:6px}
+input{border:1px solid #40516b;border-radius:7px;padding:11px 12px;background:#0f1620;width:100%}input::placeholder{color:#889bb4}
+nav{margin-top:14px}.game-group{margin:17px 0}.game-name{font-size:14px;margin:0 8px 6px;font-weight:650}
+.run{display:block;width:100%;text-align:left;padding:10px 12px;border:1px solid transparent;background:transparent;border-radius:8px}
+.run[aria-current="true"]{border-color:#536f94;background:#233954}.run small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+main{width:100%;max-width:1360px;padding:30px clamp(18px,3vw,42px) 60px;min-width:0}
+h1{font-size:clamp(28px,3.1vw,38px);letter-spacing:-.038em;line-height:1.1;margin:3px 0 10px}h2{font-size:20px;margin:0}p{line-height:1.5}.metadata{margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 18px}
+.stats section{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:16px 19px}
+.stats h2{font-size:13px;color:var(--muted);font-weight:500}.stats strong{display:block;font-weight:600;letter-spacing:-.025em;font-size:28px;margin:7px 0}
+a{color:var(--blue);text-underline-offset:3px}button,.action{cursor:pointer}.actions,.downloads div,.pager{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap}
+.action,.pager button{padding:9px 14px;border:1px solid #516e96;border-radius:7px;text-decoration:none;background:#253b59;color:#f1f6ff}
+.action:hover,.pager button:hover,.run:hover{background:#284361}.downloads{margin:17px 0 26px}.downloads h2{font-size:13px;color:var(--muted);margin-bottom:9px}.downloads a{font-size:14px}
+.tabs{display:flex;gap:20px;border-bottom:1px solid var(--line)}.tabs button{padding:9px 1px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted)}.tabs button[aria-pressed=true]{color:#e5f0ff;border-color:#89b7ef}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:20px 0 12px}.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:12px 9px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;font-variant-numeric:tabular-nums}
+th{color:var(--muted);font-size:12px}td:first-child,th:first-child{text-align:left;width:70%}td p{font-size:13px;color:var(--muted);margin:5px 0}td strong,.review p{overflow-wrap:anywhere}
+.review{padding:14px 0;border-bottom:1px solid var(--line)}.review p{white-space:pre-wrap;margin:7px 0}.review-head,.review summary{font-size:13px;color:var(--muted)}summary{cursor:pointer}
+.pager{margin:15px 0}.pager button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #a6c9ff;outline-offset:3px}
+.skip,.screenreader{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.skip:focus{clip-path:none;width:auto;height:auto;background:#131b26;padding:8px}
+[hidden]{display:none!important}#data-status:empty{display:none}
+@media(max-width:760px){.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line);padding:15px}nav{max-height:190px;overflow:auto}.game-group{margin:8px 0}.top{flex-wrap:wrap;gap:4px 12px}.stats{gap:6px}.stats section{padding:10px}.stats strong{font-size:22px}.stats span{font-size:11px}.actions,.downloads div{gap:10px}main{padding-top:20px}th,td{padding:9px 4px}}

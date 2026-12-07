@@ -4,6 +4,11 @@
   const language = document.getElementById('published-language');
   const key = controls.dataset.key;
   const lang = controls.dataset.lang;
+  if (location.protocol === 'file:') {
+    const name = game.selectedOptions[0].textContent;
+    controls.replaceChildren(document.createTextNode(name+' · '+(lang==='ru'?'Русский':'English')));
+    return;
+  }
   function navigate() {
     if (/^[a-f0-9]{24}$/.test(game.value) && ['ru','en'].includes(language.value))
       location.assign(new URL('../'+game.value+'/'+language.value+'.html', location.href));

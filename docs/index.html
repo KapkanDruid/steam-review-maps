@@ -1,1 +1,32 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Steam Review Maps</title><link rel="stylesheet" href="shell.css"><main><section><h1>Steam Review Maps</h1><ul id="maps"></ul><p id="empty"></p></section></main><script src="index.js"></script></html>
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Каталог карт отзывов Steam</title>
+<link rel="stylesheet" href="catalog.css?v=2"><script defer src="index.js?v=2"></script></head>
+<body><a class="skip" href="#detail">К выбранной игре</a>
+<header class="top"><div class="brand">Steam Review Maps</div><span id="catalog-count"></span></header>
+<div class="layout">
+<aside><label for="game-search">Найти игру или модель</label>
+<input type="search" id="game-search" placeholder="Название, AppID, модель">
+<nav id="games" aria-label="Опубликованные игры"></nav></aside>
+<main id="detail" tabindex="-1"><p id="notice" role="status">Загружаем каталог…</p>
+<article id="game-detail" hidden>
+<h1 id="name"></h1><p class="metadata" id="models"></p>
+<div class="stats">
+<section><h2>Обработано отзывов</h2><strong id="review-count"></strong><span id="period"></span></section>
+<section><h2>Утверждений</h2><strong id="claim-count"></strong><span>Выделено из отзывов</span></section>
+<section><h2>Тем</h2><strong id="topic-count"></strong><span>В обеих версиях карты</span></section>
+</div>
+<div class="actions" id="maps"></div>
+<section class="downloads"><h2>Скачать</h2><div id="downloads"></div></section>
+<div class="tabs" aria-label="Данные игры"><button id="topics-tab" type="button" aria-pressed="true">Темы</button><button id="reviews-tab" type="button" aria-pressed="false">Отзывы</button></div>
+<div class="section-heading"><h2 id="table-title">Каталог тем</h2><span id="matches" aria-live="polite"></span></div>
+<label class="screenreader" for="data-search" id="data-label">Поиск по темам</label>
+<input type="search" id="data-search" placeholder="Поиск по названиям и определениям">
+<p id="data-status" role="status"></p>
+<div class="table-wrap" id="topic-wrap"><table><thead><tr><th>Тема и определение</th><th>Отзывов</th><th>Положит.</th><th>Отрицат.</th></tr></thead><tbody id="topic-rows"></tbody></table></div>
+<div id="review-rows" hidden></div>
+<div class="pager" id="pager"><button id="prev" type="button">Назад</button><span id="page"></span><button id="next" type="button">Далее</button></div>
+</article></main></div></body></html>
