@@ -1,3 +1,16 @@
 {
-  "maps": []
+  "maps": [
+    {
+      "key": "5ba1ac8332bb042401ff67c0",
+      "game": "Slay the Spire 2",
+      "app_id": 2868840,
+      "analysis": "gpt-6.1-terra",
+      "translation": "gpt-6-luna",
+      "effort": "xhigh",
+      "since": "2026-08-01",
+      "reviews": 15103,
+      "claims": 22829,
+      "topics": 6127
+    }
+  ]
 }
