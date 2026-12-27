@@ -40,6 +40,19 @@
       "snapshot_date": "2026-11-17"
     },
     {
+      "key": "f249b6071e0cc95a4fe3ab94",
+      "game": "Gladiator Guild Manager",
+      "app_id": 1043260,
+      "analysis": "gpt-6.1-terra",
+      "translation": "gpt-6-luna",
+      "effort": "xhigh",
+      "since": null,
+      "snapshot_date": "2026-12-26",
+      "reviews": 4154,
+      "claims": 12815,
+      "topics": 4750
+    },
+    {
       "key": "5ba1ac8332bb042401ff67c0",
       "game": "Slay the Spire 2",
       "app_id": 2868840,
