@@ -53,6 +53,19 @@
       "topics": 4750
     },
     {
+      "key": "bce935b4c6166539a4e3bc55",
+      "game": "Here Comes the Horde",
+      "app_id": 5066010,
+      "analysis": "gpt-6.1-terra",
+      "translation": "gpt-6-luna",
+      "effort": "xhigh",
+      "since": null,
+      "snapshot_date": "2026-12-07",
+      "reviews": 2642,
+      "claims": 6991,
+      "topics": 1821
+    },
+    {
       "key": "5ba1ac8332bb042401ff67c0",
       "game": "Slay the Spire 2",
       "app_id": 2868840,
