@@ -14,6 +14,19 @@
       "snapshot_date": "2026-10-31"
     },
     {
+      "key": "4610df003bd2e2c5686133c2",
+      "game": "Despot's Game: Dystopian Battle Simulator",
+      "app_id": 1227280,
+      "analysis": "gpt-6.1-terra",
+      "translation": "gpt-6-luna",
+      "effort": "xhigh",
+      "since": null,
+      "snapshot_date": "2026-12-26",
+      "reviews": 3391,
+      "claims": 9473,
+      "topics": 3705
+    },
+    {
       "key": "4c2495c5319182436d2bd2fc",
       "game": "Despotism 3k",
       "app_id": 699920,
