@@ -14,6 +14,19 @@
       "snapshot_date": "2026-10-31"
     },
     {
+      "key": "4c2495c5319182436d2bd2fc",
+      "game": "Despotism 3k",
+      "app_id": 699920,
+      "analysis": "gpt-6.1-terra",
+      "translation": "gpt-6-luna",
+      "effort": "xhigh",
+      "since": null,
+      "snapshot_date": "2026-11-02",
+      "reviews": 3846,
+      "claims": 9167,
+      "topics": 2654
+    },
+    {
       "key": "09c50ddb1fa310d5b1e2dcb6",
       "game": "Die in the Dungeon",
       "app_id": 2026820,
